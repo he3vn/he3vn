@@ -2,7 +2,7 @@
      by .github/workflows/update-profile-art.yml. Spacing is baked into the SVGs, so keep this
      block free of blank lines and keep the cards in a row on one line with no spaces between them. -->
 <div align="center">
-<a href="https://bastiien.pages.dev/home"><img src="./cards/hero.svg" width="100%" alt="Bastien, also known as he3vn. I build macOS apps, terminal tools and web games, one small project at a time." /></a><br>
+<a href="https://bastiien.pages.dev"><img src="./cards/hero.svg" width="100%" alt="Bastien, also known as he3vn. I build macOS apps, terminal tools and web games, one small project at a time." /></a><br>
 <img src="./cards/heatmap.svg" width="100%" alt="Bastien's contribution graph, in blue, refreshed daily" /><br>
 <img src="./cards/activity.svg" width="100%" alt="Contributions in the last 12 months, by month, with streak and busiest day" /><br>
 <a href="https://github.com/he3vn/Notifio"><img src="./cards/build.svg" width="33.333%" alt="BUILD: 23 repos" /></a><a href="https://github.com/he3vn/HackClubbieHakari"><img src="./cards/brand.svg" width="33.333%" alt="SHIP: 21 stars" /></a><a href="https://github.com/he3vn/Aroe"><img src="./cards/learn.svg" width="33.333%" alt="STACK: 7 languages" /></a><br>
